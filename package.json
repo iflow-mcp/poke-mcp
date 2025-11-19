@@ -1,5 +1,5 @@
 {
-  "name": "poke-mcp",
+  "name": "@iflow-mcp/poke-mcp",
   "version": "1.0.0",
   "description": "Pokémon information MCP server",
   "main": "index.js",
